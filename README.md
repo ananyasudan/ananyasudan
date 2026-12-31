@@ -7,14 +7,16 @@ I'm looking for full-time roles in finance, data analytics and quantitative rese
 
 ## Projects
 
-### Making Markets After Dark
+### [Making Markets After Dark](https://github.com/ananyasudan/making-markets-after-dark)
 *C++, Python, scikit-learn*
 
-US stocks began trading overnight on Nasdaq in December 2026. I built an order book and backtester to
-see whether a market maker could make money in that session. Overnight spreads were a median 3.6x wider
-than daytime, and my best strategy came close to breaking even but didn't make a profit yet.
+US stocks began trading overnight on Nasdaq in December 2026, and I wanted to know whether a market
+maker could make money in that session. I built a C++ order book and backtester where simulated orders
+wait their turn in the queue, as they would on a real exchange. I also trained a machine learning model
+to spot trades likely to move the price against the market maker. I'm still working on the study and
+plan to add the paper and results in early 2027.
 
-Code coming soon.
+[View the code](https://github.com/ananyasudan/making-markets-after-dark)
 
 ### Do AI Buzzwords Amplify the Price Reaction to Earnings News?
 *Python, WRDS, SEC EDGAR*
