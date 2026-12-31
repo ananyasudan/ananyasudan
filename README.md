@@ -12,7 +12,7 @@ I'm looking for full-time roles in finance, data analytics and quantitative rese
 
 US stocks began trading overnight on Nasdaq in December 2026. I built an order book and backtester to
 see whether a market maker could make money in that session. Overnight spreads were a median 3.6x wider
-than daytime, and my best strategy came close to breaking even but didn't make a profit.
+than daytime, and my best strategy came close to breaking even but didn't make a profit yet.
 
 Code coming soon.
 
